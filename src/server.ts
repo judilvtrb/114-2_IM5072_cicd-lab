@@ -2,7 +2,7 @@ import { buildApp } from './app';
 
 const app = buildApp({ logger: true });
 //const port = Number(process.env.PORT || 3000);
-const port: string = Number(process.env.PORT || 3000);
+const port: number = "this should be a number";
 const host = process.env.HOST || '0.0.0.0';
 
 
