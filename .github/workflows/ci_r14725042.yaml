@@ -1,6 +1,6 @@
 name: CI r14725042
 
-run-name: Success Demo
+run-name: Failure Demo
 
 on:
   push:
